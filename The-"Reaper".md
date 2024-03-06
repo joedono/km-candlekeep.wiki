@@ -7,4 +7,4 @@ You find a sailing captain's logbook. It's mostly records of mundane trading and
 
 Quinn met with Lykos Divatcus, a male red dragonborn and marine biologist, at CandleCon. Lykos has some new findings to share. He has several large teeth and a large claw from an as-yet undiscovered and unnamed leviathan creature that appears to have made its home just off the Sword Coast. The tooth is not that big, though it is does curve at a strange angle, like a snake tooth. The claw is VERY long, black, with threads of red flesh at the base.
 
-Quinn journeyed to Waterdeep with Lykos, and learned that all ships are being asked to make "required modifications" as soon as possible. Those "modifications" are drums built into the supports of the hull of the ships.
+Quinn journeyed to Waterdeep with Lykos, and learned that all ships are being asked to make "required modifications" as soon as possible. Those "modifications" are drums built into the supports of the hull of the ships. Quinn also learns that local wildlife in the waters of the Sword Coast seem to be fleeing something. The ship captain mentions that he sees whales and dolphins far less frequently this past year.
