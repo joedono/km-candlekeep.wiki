@@ -8,7 +8,7 @@ For each week you spend Pit Fighting, make three checks:
 
 You can replace one of these checks with an Attack Roll of one of your weapons each week.
 
-DC = 2d10 + 5
+DC = 2d10 + 5 (DM's roll)
 - 0 successes = no wins, no earnings
 - 1 success = win 50gp
 - 2 successes = win 100gp
