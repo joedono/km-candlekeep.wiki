@@ -37,7 +37,7 @@ Having the above will mean the mine earns 7pp / week for the party, but will pre
 
 Adding additional miners beyond the first 10 will increase the mine's earnings by 4gp per week per miner added, up to a maximum of 30 miners (total 15pp / week). Any more than that will be unsustainable considering the land available in Vermeillon to build housing on. It can't really be expanded due to being built on a mountainside.
 
-### Town Growth
+## Town Growth
 Once the mine starts turning a profit, it will naturally attract other trappings of a normal town, such as:
 1. Tavern
 2. Mayor
