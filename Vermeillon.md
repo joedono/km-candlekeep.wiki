@@ -10,6 +10,11 @@ Quinn has started organizing things in the mine and attempting to recruit new wo
 
 Since the point of the operation is literally to earn money from the ground, the workers will just take their pay from what they mine. Therefore, I'm artificially reducing the amount of money the party earns from the mine to account for expenses paid to the staff.
 
+### Current Staff
+1. 6 experienced miners
+2. 1 quartermaster - Artos Paquette (male gnome)
+3. 1 general manager - Talavica Paquette (female gnome)
+
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
 1. 6 experienced miners
