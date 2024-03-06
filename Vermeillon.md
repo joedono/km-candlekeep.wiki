@@ -1,0 +1,50 @@
+The players cleared out an abandoned platinum mine in Vermeillon on a previous adventure and are working on getting it back up and running again.
+
+## Wand & Hammer
+Oakenmane has spent the time getting the forge working at the Wand & Hammer and has begun using it to make stuff.
+
+## Platinum Mine
+If the party gets the mine up and running again, they stand to earn a good stipend every month. The exact amount will depend on negotiations with the miners guilds and recruitment.
+
+Quinn has started organizing things in the mine and attempting to recruit new workers. He has already recruited a team of 6 miners, but they're basically fresh graduates, eager to go to work wherever they can. They'll be considered unskilled labor for a time, and will only be able to mine enough to keep themselves fed. Someone better find a mentor for them soon.
+
+Since the point of the operation is literally to earn money from the ground, the workers will just take their pay from what they mine. Therefore, I'm artificially reducing the amount of money the party earns from the mine to account for expenses paid to the staff.
+
+### Basic Staff
+To staff the mine to the point of turning a profit, it will need:
+1. 6 experienced miners
+2. 1 quartermaster
+3. 1 general manager
+4. 1 blacksmith
+5. 2 delivery drivers
+6. 4 guards
+
+Having the above will mean the mine earns 5pp / week for the party, but will leave the mine vulnerable to medical emergencies, food shortages, and robbery. The party can also fill in for any post they are qualified for, but that means the mine won't turn a profit without them.
+
+To turn the "apprentice miners" the party has already hired into "experienced miners", the party will have to hire at least 1 experienced miner and leave them to train the apprentice miners for 2 weeks.
+
+### Full Staff
+To staff the mine to the point of never needing any upkeep from the party, it will also need:
+1. 1 doctor / healer
+2. 2 farmers
+3. 1 seamstress / tailor
+4. 1 accountant
+5. 4 additional miners
+6. 1 additional blacksmith
+7. 2 additional guards
+
+Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations.
+
+Adding additional miners beyond the first 10 will increase the mine's earnings by 4gp per week per miner added, up to a maximum of 30 miners (total 15pp / week). Any more than that will be unsustainable considering the land available in Vermeillon to build housing on. It can't really be expanded due to being built on a mountainside.
+
+### Town Growth
+Once the mine starts turning a profit, it will naturally attract other trappings of a normal town, such as:
+1. Tavern
+2. Mayor
+3. Bards
+4. Farmers
+5. Morgue
+6. Jeweler
+7. Faeries
+
+Acquiring new staff will simply be a matter of spending the downtime weeks to locate someone and rolling Persuasion/Deception/Intimidation to get them to come work in the town. The DC will go down over time and as more people are successfully recruited to the town.
