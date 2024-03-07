@@ -23,7 +23,9 @@ If the party gets the mine up and running again, they stand to earn a good stipe
 Since the point of the operation is literally to earn money from the ground, the workers will just take their pay from what they mine. Therefore, I'm artificially reducing the amount of money the party earns from the mine to account for expenses paid to the staff.
 
 ### Current Status
-Quinn has found a gnomish couple to serve as quartermaster and general manager. Artos has taken the 6 apprentice miners and turned them into experienced miners.
+Quinn has started organizing things in the mine and attempting to recruit new workers. He has already recruited a team of 6 miners, but they're basically fresh graduates, eager to go to work wherever they can. They'll be considered unskilled labor for a time, and will only be able to mine enough to keep themselves fed. Someone better find a mentor for them soon.
+
+Quinn has found a gnomish couple to serve as quartermaster and general manager, Artos and Talavica Paquette. Artos has taken the 6 apprentice miners and turned them into experienced miners.
 
 ### Current Staff
 1. 6 experienced miners
