@@ -4,6 +4,7 @@ The players cleared out an abandoned platinum mine in Vermeillon on a previous a
 Oakenmane has spent the time getting the forge working at the Wand & Hammer and has begun using it to make stuff.
 
 Oakenmane has recruited two smiths to work in the Wand & Hammer:
+
 **Armani Eaves**
 * Short male human with blond hair
 * Married to Stephani
