@@ -43,8 +43,6 @@ To staff the mine to the point of turning a profit, it will need:
 
 Having the above will mean the mine earns 5pp / week for the party, but will leave the mine vulnerable to medical emergencies, food shortages, and robbery. The party can also fill in for any post they are qualified for, but that means the mine won't turn a profit without them.
 
-To turn the "apprentice miners" the party has already hired into "experienced miners", the party will have to hire at least 1 experienced miner and leave them to train the apprentice miners for 2 weeks.
-
 ### Full Staff
 To staff the mine to the point of never needing any upkeep from the party, it will also need:
 1. 1 doctor / healer
