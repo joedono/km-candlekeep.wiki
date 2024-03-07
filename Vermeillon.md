@@ -3,12 +3,26 @@ The players cleared out an abandoned platinum mine in Vermeillon on a previous a
 ## Wand & Hammer
 Oakenmane has spent the time getting the forge working at the Wand & Hammer and has begun using it to make stuff.
 
+Oakenmane has recruited two smiths to work in the Wand & Hammer:
+**Armani Eaves**
+* Short male human with blond hair
+* Married to Stephani
+* Has an honest face
+* Won't shut up about how beautiful his wife is
+
+**Owen Gulley**
+* Male halfling
+* Extremely shy
+* Has been following his brother, Arthur, around since they were little
+* Arthur managed to convince Owen to strike out on his own as a smith.
+
 ## Platinum Mine
 If the party gets the mine up and running again, they stand to earn a good stipend every month. The exact amount will depend on negotiations with the miners guilds and recruitment.
 
-Quinn has started organizing things in the mine and attempting to recruit new workers. He has already recruited a team of 6 miners, but they're basically fresh graduates, eager to go to work wherever they can. They'll be considered unskilled labor for a time, and will only be able to mine enough to keep themselves fed. Someone better find a mentor for them soon.
-
 Since the point of the operation is literally to earn money from the ground, the workers will just take their pay from what they mine. Therefore, I'm artificially reducing the amount of money the party earns from the mine to account for expenses paid to the staff.
+
+### Current Status
+Quinn has found a gnomish couple to serve as quartermaster and general manager. Artos has taken the 6 apprentice miners and turned them into experienced miners.
 
 ### Current Staff
 1. 6 experienced miners
