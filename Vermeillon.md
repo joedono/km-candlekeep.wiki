@@ -53,7 +53,7 @@ To staff the mine to the point of never needing any upkeep from the party, it wi
 6. 1 additional blacksmith
 7. 2 additional guards
 
-Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations.
+Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations. The party will need to step in if there's a dragon attack or something.
 
 Adding additional miners beyond the first 10 will increase the mine's earnings by 4gp per week per miner added, up to a maximum of 30 miners (total 15pp / week). Any more than that will be unsustainable considering the land available in Vermeillon to build housing on. It can't really be expanded due to being built on a mountainside.
 
