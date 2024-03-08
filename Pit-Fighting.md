@@ -54,10 +54,10 @@ DCs = 2d10 + 5 (DM's roll)
 
 ## Amberdune Pack
 The members of the Amberdune Pack are also accomplished fighters. Kyriv and Quinn have introduced them to the world of Pit Fighting as an alternative way to earn money.
-* Avani - middle-aged "mother" of the pack. Working as the pack's bookie
-* Marliza - petite female jackleware. Extremely cunning
-* Ramah - outspoken male jackleware. Loves to hype up the crowd
-* Theryn - younger male jackleware with deft hands. A cautious fighter
+* **Avani** - middle-aged "mother" of the pack. Working as the pack's bookie
+* **Marliza** - petite female jackleware. Extremely cunning
+* **Ramah** - outspoken male jackleware. Loves to hype up the crowd
+* **Theryn** - younger male jackleware with deft hands. A cautious fighter
 
 ## Complications
 A new challenger has appeared that is winning pit fights in cities all along the Sword Coast. Guthaug is a half-orc fighter with an ego to match his winning streak.
