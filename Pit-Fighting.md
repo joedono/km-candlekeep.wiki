@@ -51,6 +51,7 @@ DCs = 2d10 + 5 (DM's roll)
 - Expert 3D Fighter
 - Acknowledged Kyriv's fighting prowess
 - Not yet a member of the Candlekeep Fighting Pit that Kyriv and Quinn are trying to put together
+- Attempting to research possibilities for making his Way of the Flying Fist self-sufficient
 
 ## Amberdune Pack
 The members of the Amberdune Pack are also accomplished fighters. Kyriv and Quinn have introduced them to the world of Pit Fighting as an alternative way to earn money.
