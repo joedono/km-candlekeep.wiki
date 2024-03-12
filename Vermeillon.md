@@ -27,7 +27,7 @@ Quinn has started organizing things in the mine and attempting to recruit new wo
 
 Quinn has found a gnomish couple to serve as quartermaster and general manager, Artos and Talavica Paquette. Artos has taken the 6 apprentice miners and turned them into experienced miners.
 
-Marg recruited Arlan, Jaida, and Banona
+Marg recruited Arlan, Jaida, and Banona.
 
 ### Current Staff
 1. 6 experienced miners
