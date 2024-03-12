@@ -30,7 +30,7 @@ Quinn has found a gnomish couple to serve as quartermaster and general manager, 
 ### Current Staff
 1. 6 experienced miners
 2. 1 quartermaster - Artos Paquette (male gnome)
-3. 1 general manager - Talavica Paquette (female gnome)
+3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
 
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
