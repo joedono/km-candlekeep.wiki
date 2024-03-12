@@ -62,3 +62,8 @@ The members of the Amberdune Pack are also accomplished fighters. Kyriv and Quin
 
 ## Complications
 A new challenger has appeared that is winning pit fights in cities all along the Sword Coast. Guthaug is a half-orc fighter with an ego to match his winning streak.
+
+## Way of the Flying Fist
+Mack and some of his fellow monks dream of a fighting style where a monk flies under their own power. They're employing wizards for their magical aid for now while they hone techniques for a fighting style that will eventually be their own, once they discover how to do it.
+
+Kyriv and Mack find one account of a monk levitating under their own power. Havel the Feather meditated for 6 hours before slowly rising 6 inches off the ground. The achievement was recorded as a novelty or a parlor trick and dismissed.
