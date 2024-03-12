@@ -27,10 +27,15 @@ Quinn has started organizing things in the mine and attempting to recruit new wo
 
 Quinn has found a gnomish couple to serve as quartermaster and general manager, Artos and Talavica Paquette. Artos has taken the 6 apprentice miners and turned them into experienced miners.
 
+Marg recruited Arlan, Jaida, and Banona
+
 ### Current Staff
 1. 6 experienced miners
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
+4. 1 delivery driver - Arlan North (male human)
+5. 1 guard - Banona Burk (female gnome)
+6. 1 cook - Jaida Perdomo (female human)
 
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
