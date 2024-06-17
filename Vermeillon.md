@@ -31,16 +31,19 @@ Marg recruited Arlan, Jaida, and Banona.
 
 Quinn found a blacksmith and two generalists, suitable to be drivers or guards. The blacksmith is Darcie Serna, a female human with a cold and harsh personality. She cares only for her work and her three children, Alan, Aubra, and Eugenia, all under the age of 10. The three children perform odd jobs in the smithy and indulge only in quiet and harmless forms of childish mischief, fearing their mother's wrath. One of the generalists is Uren Metcalf, a male half-elf who is enthusiastic and a former circus performer. He has a tendency to do cartwheels and tumbles when just walking around. No particular skills, but a strong and agile body to be put to work. The other generalist is Peter Gnarlbreaker, a male dwarf with a talkative nature. He doesn't have any children of his own, but he has a large number of nieces and nephews that he wants to help provide for.
 
-Quinn decides to recruit all three, Uren to the ___ position and Peter to the ____ position.
+Quinn decides to recruit all three, Uren and Peter were hired as guards
 
 ### Current Staff
 1. 6 experienced miners
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
+4. 1 blacksmith - Darcie Serna (female human)
 4. 1 delivery driver
     - Arlan North (male human)
-5. 1 guard
+5. 3 guards
     - Banona Burk (female gnome)
+    - Uren Metcalf (male half-elf)
+    - Peter Gnarlbreaker (male dwarf)
 6. 1 cook - Jaida Perdomo (female human)
 
 ### Basic Staff
