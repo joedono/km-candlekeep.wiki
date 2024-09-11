@@ -31,7 +31,9 @@ Marg recruited Arlan, Jaida, and Banona.
 
 Quinn found a blacksmith and two generalists, suitable to be drivers or guards. The blacksmith is Darcie Serna, a female human with a cold and harsh personality. She cares only for her work and her three children, Alan, Aubra, and Eugenia, all under the age of 10. The three children perform odd jobs in the smithy and indulge only in quiet and harmless forms of childish mischief, fearing their mother's wrath. One of the generalists is Uren Metcalf, a male half-elf who is enthusiastic and a former circus performer. He has a tendency to do cartwheels and tumbles when just walking around. No particular skills, but a strong and agile body to be put to work. The other generalist is Peter Gnarlbreaker, a male dwarf with a talkative nature. He doesn't have any children of his own, but he has a large number of nieces and nephews that he wants to help provide for.
 
-Quinn decides to recruit all three, Uren and Peter were hired as guards
+Quinn decides to recruit all three, Uren and Peter were hired as guards.
+
+Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalmar Valenti, and Mairona Mccray as guards, and Jora Battlekeeper as the town doctor. This brings the mine up to Basic Staff, but the group was unable to prevent the 7 Yuan-Ti from sending their profits elsewhere for the first week, so they earned nothing.
 
 ### Current Staff
 1. 6 experienced miners
@@ -40,39 +42,39 @@ Quinn decides to recruit all three, Uren and Peter were hired as guards
 4. 1 blacksmith - Darcie Serna (female human)
 4. 2 delivery drivers
     - Arlan North (male human)
-    - TBD
+    - Sithmaith Blathmac (female elf)
 5. 6 guards
     - Banona Burk (female gnome)
     - Uren Metcalf (male half-elf)
     - Peter Gnarlbreaker (male dwarf)
-    - TBD
-    - TBD
-    - TBD
+    - Delmer Rutledge (male human)
+    - Hjalmar Valenti (male human)
+    - Mairona Mccray (female halfling)
 6. 1 cook - Jaida Perdomo (female human)
-7. 1 doctor - TBD
+7. 1 doctor - Jora Battlekeeper (female dwarf)
 
 7 Yuan-Ti naer-do-wells
 
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
-1. 6 experienced miners
-2. 1 quartermaster
-3. 1 general manager
-4. 1 blacksmith
-5. 2 delivery drivers
-6. 4 guards
+1. X 6 experienced miners
+2. X 1 quartermaster
+3. X 1 general manager
+4. X 1 blacksmith
+5. X 2 delivery drivers
+6. X 4 guards
 
 Having the above will mean the mine earns 5pp / week for the party, but will leave the mine vulnerable to medical emergencies, food shortages, and robbery. The party can also fill in for any post they are qualified for, but that means the mine won't turn a profit without them.
 
 ### Full Staff
 To staff the mine to the point of never needing any upkeep from the party, it will also need:
-1. 1 doctor / healer
+1. X 1 doctor / healer
 2. 2 farmers
 3. 1 seamstress / tailor
 4. 1 accountant
 5. 4 additional miners
 6. 1 additional blacksmith
-7. 2 additional guards
+7. X 2 additional guards
 
 Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations. The party will need to step in if there's a dragon attack or something.
 
