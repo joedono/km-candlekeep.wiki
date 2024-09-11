@@ -41,13 +41,17 @@ Quinn decides to recruit all three, Uren and Peter were hired as guards
 4. 2 delivery drivers
     - Arlan North (male human)
     - TBD
-5. 5 guards
+5. 6 guards
     - Banona Burk (female gnome)
     - Uren Metcalf (male half-elf)
     - Peter Gnarlbreaker (male dwarf)
     - TBD
     - TBD
+    - TBD
 6. 1 cook - Jaida Perdomo (female human)
+7. 1 doctor - TBD
+
+7 Yuan-Ti naer-do-wells
 
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
