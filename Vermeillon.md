@@ -38,12 +38,15 @@ Quinn decides to recruit all three, Uren and Peter were hired as guards
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
 4. 1 blacksmith - Darcie Serna (female human)
-4. 1 delivery driver
+4. 2 delivery drivers
     - Arlan North (male human)
-5. 3 guards
+    - TBD
+5. 5 guards
     - Banona Burk (female gnome)
     - Uren Metcalf (male half-elf)
     - Peter Gnarlbreaker (male dwarf)
+    - TBD
+    - TBD
 6. 1 cook - Jaida Perdomo (female human)
 
 ### Basic Staff
