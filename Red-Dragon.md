@@ -6,6 +6,7 @@ Rael is doing research into the red dragon that obliterated his home. Rael was h
 3. One red dragon was sighted flying north-east around the time Rael's home was destroyed. It flew in the direction of the High Forest or the Nether Mountains
 4. Ancient Dragons do not get sick. They do not have symptoms of sickness, such as coughs. If they are born with a defect that makes it hard for them to breathe, they do not survive hatching. If a dragon is sick and coughing, it is something powerful, like a magical plague or a parasite from hell or something.
 5. There are three accounts of famous dragons with smooth heads. Two of them are black dragons, and the last is a red dragon who hasn't been seen in 1700 years.
+6. Three semi-famous ancient red dragons that have had recent sightings (in the last several hundred years): Quinnarth of the Eternal Fire, and Sharri the Gifted, and Devolth the Voiceless One
 
 ## What Rael has Learned About Silvermoon Forest
 1. It is a small forest, by Sword Coast standards, but it still has a couple of the oldest trees in Faerun. Their wood might be the stuff of legend. Rael's community might not have explicitly worshiped these trees, but understood that they were important and worth preserving / not disturbing.
