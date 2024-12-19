@@ -5,7 +5,7 @@ Oakenmane has spent the time getting the forge working at the Wand & Hammer and 
 
 Oakenmane has recruited two smiths to work in the Wand & Hammer:
 
-**Armani Eaves**
+**Armani Eaves (dismissed to work for the mine)**
 * Short male human with blond hair
 * Married to Stephani
 * Has an honest face
@@ -39,7 +39,9 @@ Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalma
 1. 6 experienced miners
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
-4. 1 blacksmith - Darcie Serna (female human)
+4. 2 blacksmiths
+    - Darcie Serna (female human)
+    - Armani Eaves (male human)
 4. 2 delivery drivers
     - Arlan North (male human)
     - Sithmaith Blathmac (female elf)
