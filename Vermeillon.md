@@ -79,7 +79,7 @@ To staff the mine to the point of never needing any upkeep from the party, it wi
 3. [ ] 1 seamstress / tailor
 4. [ ] 1 accountant
 5. [X] 4 additional miners
-6. [ ] 1 additional blacksmith
+6. [X] 1 additional blacksmith
 7. [X] 2 additional guards
 
 Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations. The party will need to step in if there's a dragon attack or something.
