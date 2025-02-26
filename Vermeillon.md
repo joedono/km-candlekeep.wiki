@@ -57,6 +57,10 @@ Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalma
 
 7 Yuan-Ti naer-do-wells
 
+#### Earnings
+5pp / week
+13 Miners = additional 12gp / week
+
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
 1. X 6 experienced miners
