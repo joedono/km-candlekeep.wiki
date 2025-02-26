@@ -63,24 +63,24 @@ Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalma
 
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
-1. X 6 experienced miners
-2. X 1 quartermaster
-3. X 1 general manager
-4. X 1 blacksmith
-5. X 2 delivery drivers
-6. X 4 guards
+1. [X] 6 experienced miners
+2. [X] 1 quartermaster
+3. [X] 1 general manager
+4. [X] 1 blacksmith
+5. [X] 2 delivery drivers
+6. [X] 4 guards
 
 Having the above will mean the mine earns 5pp / week for the party, but will leave the mine vulnerable to medical emergencies, food shortages, and robbery. The party can also fill in for any post they are qualified for, but that means the mine won't turn a profit without them.
 
 ### Full Staff
 To staff the mine to the point of never needing any upkeep from the party, it will also need:
-1. X 1 doctor / healer
-2. 2 farmers
-3. 1 seamstress / tailor
-4. 1 accountant
-5. 4 additional miners
-6. 1 additional blacksmith
-7. X 2 additional guards
+1. [X] 1 doctor / healer
+2. [ ] 2 farmers
+3. [ ] 1 seamstress / tailor
+4. [ ] 1 accountant
+5. [ ] 4 additional miners
+6. [ ] 1 additional blacksmith
+7. [X] 2 additional guards
 
 Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations. The party will need to step in if there's a dragon attack or something.
 
