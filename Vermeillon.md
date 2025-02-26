@@ -36,7 +36,9 @@ Quinn decides to recruit all three, Uren and Peter were hired as guards.
 Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalmar Valenti, and Mairona Mccray as guards, and Jora Battlekeeper as the town doctor. This brings the mine up to Basic Staff, but the group was unable to prevent the 7 Yuan-Ti from sending their profits elsewhere for the first week, so they earned nothing.
 
 ### Current Staff
-1. 6 experienced miners
+1. 13 Miners
+    - 6 experienced miners
+    - 7 Yuan-Ti naer-do-wells
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
 4. 2 blacksmiths
@@ -54,8 +56,6 @@ Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalma
     - Mairona Mccray (female halfling)
 6. 1 cook - Jaida Perdomo (female human)
 7. 1 doctor - Jora Battlekeeper (female dwarf)
-
-7 Yuan-Ti naer-do-wells
 
 #### Earnings
 * 5pp / week
