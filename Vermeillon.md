@@ -35,6 +35,8 @@ Quinn decides to recruit all three, Uren and Peter were hired as guards.
 
 Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalmar Valenti, and Mairona Mccray as guards, and Jora Battlekeeper as the town doctor. This brings the mine up to Basic Staff, but the group was unable to prevent the 7 Yuan-Ti from sending their profits elsewhere for the first week, so they earned nothing.
 
+Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy Lytle as farmers.
+
 ### Current Staff
 1. 13 Miners
     - 6 experienced miners
@@ -56,6 +58,10 @@ Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalma
     - Mairona Mccray (female halfling)
 6. 1 cook - Jaida Perdomo (female human)
 7. 1 doctor - Jora Battlekeeper (female dwarf)
+8. 1 tailor - William Mancuso (male human)
+9. 2 farmers
+    - Allusa Keeler (female gnome)
+    - Kennedy Lytle (male human)
 
 #### Earnings
 * 5pp / week
@@ -75,8 +81,8 @@ Having the above will mean the mine earns 5pp / week for the party, but will lea
 ### Full Staff
 To staff the mine to the point of never needing any upkeep from the party, it will also need:
 1. [X] 1 doctor / healer
-2. [ ] 2 farmers
-3. [ ] 1 seamstress / tailor
+2. [X] 2 farmers
+3. [X] 1 seamstress / tailor
 4. [ ] 1 accountant
 5. [X] 4 additional miners
 6. [X] 1 additional blacksmith
@@ -84,6 +90,27 @@ To staff the mine to the point of never needing any upkeep from the party, it wi
 
 Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations. The party will need to step in if there's a dragon attack or something.
 
+### Optional
+1. [X] miner
+2. [X] miner
+3. [X] miner
+4. [ ] miner
+5. [ ] miner
+6. [ ] miner
+7. [ ] miner
+8. [ ] miner
+9. [ ] miner
+10. [ ] miner
+11. [ ] miner
+12. [ ] miner
+13. [ ] miner
+14. [ ] miner
+15. [ ] miner
+16. [ ] miner
+17. [ ] miner
+18. [ ] miner
+19. [ ] miner
+20. [ ] miner
 Adding additional miners beyond the first 10 will increase the mine's earnings by 4gp per week per miner added, up to a maximum of 30 miners (total 15pp / week). Any more than that will be unsustainable considering the land available in Vermeillon to build housing on. It can't really be expanded due to being built on a mountainside.
 
 ## Town Growth
