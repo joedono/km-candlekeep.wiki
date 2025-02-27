@@ -10,3 +10,5 @@ Quinn met with Lykos Divatcus, a male red dragonborn and marine biologist, at Ca
 Quinn journeyed to Waterdeep with Lykos, and learned that all ships are being asked to make "required modifications" as soon as possible. Those "modifications" are drums built into the supports of the hull of the ships. Quinn also learns that local wildlife in the waters of the Sword Coast seem to be fleeing something. The ship captain mentions that he sees whales and dolphins far less frequently this past year.
 
 During the trip to the Grippli village during the Book of Cylinders chapter, the party encountered a pair of Reaper Leviathans out at sea. With the support of the drums built into the hull of the ship, the Dog Ear, the party was able to fight off the creatures.
+
+During Quinn's sailor training, Lykos performed an experiment to attempt to encourage the Reaper to leave the Sword Coast. A later sighting proved that the experiment was ineffective.
