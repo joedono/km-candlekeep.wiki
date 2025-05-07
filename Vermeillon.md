@@ -39,7 +39,7 @@ Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy
 
 ### Current Staff
 1. 13 Miners
-    - 6 experienced miners
+    - 7 experienced miners
     - 7 Yuan-Ti naer-do-wells
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
@@ -62,6 +62,7 @@ Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy
 9. 2 farmers
     - Allusa Keeler (female gnome)
     - Kennedy Lytle (male human)
+10. 1 potter - Amadale Lissa (female elf)
 
 #### Earnings
 * 5pp / week
@@ -94,7 +95,7 @@ Having the above will mean the mine earns 7pp / week for the party, but will pre
 1. miner X
 2. miner X
 3. miner X
-4. miner
+4. miner X
 5. miner
 6. miner
 7. miner
