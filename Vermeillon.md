@@ -42,7 +42,7 @@ Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy
     - 7 experienced miners
     - 7 Yuan-Ti naer-do-wells
 2. 1 quartermaster - Artos Paquette (male gnome)
-3. 1 general manager / temporary accountant - Talavica Paquette (female gnome)
+3. 1 general manager - Talavica Paquette (female gnome)
 4. 2 blacksmiths
     - Darcie Serna (female human)
     - Armani Eaves (male human)
@@ -63,6 +63,7 @@ Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy
     - Allusa Keeler (female gnome)
     - Kennedy Lytle (male human)
 10. 1 potter - Amadale Lissa (female elf)
+11. 1 accountant - Mattosa Catusius (female dragonborn)
 
 #### Earnings
 * 5pp / week
@@ -84,7 +85,7 @@ To staff the mine to the point of never needing any upkeep from the party, it wi
 1. [X] 1 doctor / healer
 2. [X] 2 farmers
 3. [X] 1 seamstress / tailor
-4. [ ] 1 accountant
+4. [X] 1 accountant
 5. [X] 4 additional miners
 6. [X] 1 additional blacksmith
 7. [X] 2 additional guards
