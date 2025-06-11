@@ -62,8 +62,7 @@ Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy
 9. 2 farmers
     - Allusa Keeler (female gnome)
     - Kennedy Lytle (male human)
-10. 1 potter - Amadale Lissa (female elf)
-11. 1 accountant - Mattosa Catusius (female dragonborn)
+10. 1 accountant - Mattosa Catusius (female dragonborn)
 
 #### Earnings
 * 5pp / week
