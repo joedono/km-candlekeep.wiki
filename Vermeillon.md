@@ -38,9 +38,10 @@ Quinn recruited Sithmaith Blathmac as a delivery driver, Delmer Rutledge, Hjalma
 Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy Lytle as farmers.
 
 ### Current Staff
-1. 13 Miners
+1. 19 Miners
     - 7 experienced miners
     - 7 Yuan-Ti naer-do-wells
+    - 5 Immortal Lotus monks
 2. 1 quartermaster - Artos Paquette (male gnome)
 3. 1 general manager - Talavica Paquette (female gnome)
 4. 2 blacksmiths
@@ -66,7 +67,7 @@ Quinn recruits William Mancuso as a tailor, along with Allusa Keeler and Kennedy
 
 #### Earnings
 * 5pp / week
-* 13 Miners = additional 12gp / week
+* 19 Miners = additional 12gp / week
 
 ### Basic Staff
 To staff the mine to the point of turning a profit, it will need:
@@ -91,16 +92,18 @@ To staff the mine to the point of never needing any upkeep from the party, it wi
 
 Having the above will mean the mine earns 7pp / week for the party, but will prevent any "regular" emergency from shutting down operations. The party will need to step in if there's a dragon attack or something.
 
-### Optional
+### Additional Miners (Past the first 10)
+Adding additional miners beyond the first 10 will increase the mine's earnings by 4gp per week per miner added, up to a maximum of 30 miners (total 15pp / week). Any more than that will be unsustainable considering the land available in Vermeillon to build housing on. It can't really be expanded due to being built on a mountainside.
+
 1. miner X
 2. miner X
 3. miner X
 4. miner X
-5. miner
-6. miner
-7. miner
-8. miner
-9. miner
+5. miner X
+6. miner X
+7. miner X
+8. miner X
+9. miner X
 10. miner
 11. miner
 12. miner
@@ -113,7 +116,10 @@ Having the above will mean the mine earns 7pp / week for the party, but will pre
 19. miner
 20. miner
 
-Adding additional miners beyond the first 10 will increase the mine's earnings by 4gp per week per miner added, up to a maximum of 30 miners (total 15pp / week). Any more than that will be unsustainable considering the land available in Vermeillon to build housing on. It can't really be expanded due to being built on a mountainside.
+### Other Features
+Tavern/Inn
+- NAME HERE
+- Operated by Abigail and Lorelai McGuinness (twins)
 
 ## Town Growth
 Once the mine starts turning a profit, it will naturally attract other trappings of a normal town, such as:
